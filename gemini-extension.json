@@ -1,0 +1,13 @@
+{
+  "name": "dialogbrain",
+  "version": "1.0.0",
+  "description": "Unified inbox MCP for WhatsApp, Telegram, Email, voice — read/send messages, search, AI agents.",
+  "mcpServers": {
+    "dialogbrain": {
+      "httpUrl": "https://api.dialogbrain.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.saloprj/dialogbrain",
+  "description": "Unified inbox MCP for WhatsApp, Telegram, Email, voice \u2014 read/send messages, search, AI agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://dialogbrain.com",
+  "repository": {
+    "url": "https://github.com/saloprj/dialogbrain-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.dialogbrain.com/mcp"
+    }
+  ]
+}
